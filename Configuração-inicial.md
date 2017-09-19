@@ -26,7 +26,9 @@ Coloque o microSD preparado no Raspi. Plugue a ponta microUSB do cabo na porta U
 
 Assim que estiver disponível por SSH, se conecte a raspberrypi.local com usuário *pi* e senha raspberry (o padrão do Raspbian); ao logar, execute `sudo raspi-config` e mude pelo menos a senha do usuário *pi*, GPU Memory para 16 e Localisation Options para pt_BR; se você instalou o Raspbian "full", mude o boot para CLI; se você quiser, mude o hostname.
 
-Aproveite para atualizar sua instalação:
+É a hora de compartilhar a sua conexão Internet com o Raspi, já que precisaremos dela para instalar pacotes; tem umas dicas [aqui](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-tweaks#sharing-network-access-to-your-pi).
+
+Com a conexão compartilhada, aproveite para atualizar sua instalação (e testar se está tudo funcionando!):
 
 ```
 sudo apt-get update && sudo apt-get upgrade
