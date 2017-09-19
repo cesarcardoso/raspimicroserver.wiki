@@ -1,6 +1,8 @@
 # Raspberry Pi Zero/Zero W Micro-Server Wiki
 
-Esta wiki documenta toda a parte técnica do projeto.
+Esta wiki documenta toda a parte técnica do projeto. A motivação e os resultados estão aqui.
+
+### Partes do projeto
 
 * Antes de instalar
 * Configuração inicial
