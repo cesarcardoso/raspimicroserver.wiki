@@ -6,7 +6,7 @@ Esta wiki documenta toda a parte técnica do projeto. A motivação e os resulta
 
 * Antes de instalar
 * Configuração inicial
-* Instalação 
+* Instalação do Nextcloud
 * Pós-Instalação
 * Utilização
 
