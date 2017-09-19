@@ -14,7 +14,7 @@ Também tenha à mão um cabo USB para microUSB normal, sem ser USB OTG.
 
 Usaremos Zeroconf/Bonjour, e o Windows não tem suporte nativo a esta tecnologia; caso sua máquina Windows não tenha o iTunes instalado, instale o [Bonjour Print Services](https://support.apple.com/kb/DL999), que funciona em todas as versões.
 
-O WSL/Bash on Ubuntu on Windows não consegue resolver nomes Zeroconf/Bonjour; este problema não ocorre com o [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) e o [Git for Windows](https://git-for-windows.github.io/).
+> O WSL/Bash on Ubuntu on Windows não consegue resolver nomes Zeroconf/Bonjour; este problema não ocorre com o [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) e o [Git for Windows](https://git-for-windows.github.io/).
 
 ### Etcher or not Etcher
 
