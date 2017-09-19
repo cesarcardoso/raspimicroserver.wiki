@@ -2,9 +2,8 @@
 
 Esta wiki documenta toda a parte técnica do projeto.
 
-## Antes de instalar
-
-## Configuração inicial
-
-## Instalação 
-
+* Antes de instalar
+* Configuração inicial
+* Instalação 
+* Pós-Instalação
+* Utilização
