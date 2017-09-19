@@ -4,13 +4,13 @@
 
 É necessário um Raspberry Pi Zero ou Zero W; o Zero W tem a vantagem de [ter oficialmente no Brasil](https://www.filipeflop.com/blog/chegou-a-raspberry-pi-zero-w/).
 
-Compre um cartão SD, da maior capacidade que puder comprar; por motivos que explicaremos adiante, não teremos como utilizar um disco externo.
+Compre um cartão SD, da maior capacidade que puder comprar; não teremos como utilizar um disco externo, já que usaremos a porta USB OTG para a conexão junto ao computador.
 
-Também tenha à mão um cabo USB para microUSB normal, sem ser USB OTG.
+Também tenha à mão um cabo USB para microUSB normal.
 
 ## Configuração de sistemas operacionais
 
-### Somente Windows
+### Zeroconf e Windows
 
 Usaremos Zeroconf/Bonjour, e o Windows não tem suporte nativo a esta tecnologia; caso sua máquina Windows não tenha o iTunes instalado, instale o [Bonjour Print Services](https://support.apple.com/kb/DL999), que funciona em todas as versões.
 
