@@ -20,4 +20,4 @@ Retire o microSD do seu computador.
 
 Coloque o microSD preparado no Raspi. Plugue a ponta microUSB do cabo na porta USB OTG e a porta USB no seu computador. Espere 90 segundos no primeiro boot, 15 a 30 segundos nos boots subsequentes, para que o Raspi boote e esteja disponível em `raspberrypi.local`.
 
-    No Windows, pode ser que o Raspberry Pi Zero seja reconhecido como um dispositivo USB Serial, em vez de USB Ethernet; baixe e descompacte o [driver USB Ethernet/RNDIS Gadget](http://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=32589075-1506-4042-9bc4-a3009153023b), abra o Gerenciador de Dispositivos e atualize o driver para que o Pi Zero seja reconhecido corretamente.
+> No Windows, pode ser que o Raspberry Pi Zero seja reconhecido como um dispositivo USB Serial, em vez de USB Ethernet; baixe e descompacte o [driver USB Ethernet/RNDIS Gadget](http://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=32589075-1506-4042-9bc4-a3009153023b), abra o Gerenciador de Dispositivos e atualize o driver para que o Pi Zero seja reconhecido corretamente.
