@@ -7,3 +7,8 @@ Esta wiki documenta toda a parte técnica do projeto.
 * Instalação 
 * Pós-Instalação
 * Utilização
+
+#### Fontes
+
+* [Configuração rápida do OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
+* [Guia de instalação do Nextcloud em Raspberry Pi](http://ifahrentholz.de/2016/install-nextcloud-on-raspberry/)
