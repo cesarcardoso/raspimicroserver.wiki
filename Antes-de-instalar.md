@@ -19,3 +19,5 @@ Usaremos Zeroconf/Bonjour, e o Windows não tem suporte nativo a esta tecnologia
 ### Etcher or not Etcher
 
 O surgimento do [Etcher](https://etcher.io/) facilitou muito o trabalho de gravar imagens SD e USB, não apenas para quem usa Windows, mas também para quem, mesmo em MacOS ou Linux, sempre se enrola com o `dd`. É altamente recomendado instalar, principalmente se você não pretende parar nas suas experimentações com Raspberry Pi ou outros SBCs.
+
+*_Siga para a [Configuração Inicial](https://github.com/cesarcardoso/raspimicroserver/wiki/Configura%C3%A7%C3%A3o-inicial)_*
