@@ -118,4 +118,12 @@ server {
 }
 ```
 
-Edite `/etc/php/7.0/fpm/php.ini` com seu editor de texto preferido e mude o valor de `upload_max_filesize` e `post_max_size`(em ambos os casos, eu uso 1000M)
+Edite `/etc/php/7.0/fpm/php.ini` com seu editor de texto preferido e:
+- mude o valor de `upload_max_filesize` e `post_max_size`(em ambos os casos, eu uso 1000M)
+- mude a linha `;cgi.fix_pathinfo=1` para `cgi.fix_pathinfo=0` (ou seja, mude o valor para 0 e tire o ponto-e-vírgula da frente)
+
+Edite `/etc/php/7.0/fpm/pool.d/www.conf` e mude a linha iniciada por `listen=` para `listen=/run/php/php7.0-fpm.sock`.
+
+Não é estritamente necessário no nosso caso, mas caso seja edite o arquivo `/etc/dphys-swapfile` e altere a linha `CONF_SWAPSIZE=100` para `CONF_SWAPSIZE=512`.
+
+Reinicie o Raspi.
