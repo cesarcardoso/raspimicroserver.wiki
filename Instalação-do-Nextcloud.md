@@ -36,3 +36,11 @@ CREATE USER 'nextcloud'@'localhost' IDENTIFIED BY 'SecurePassword';
 GRANT ALL PRIVILEGES ON nextcloud.* TO 'nextcloud'@'localhost';
 FLUSH PRIVILEGES;
 ```
+
+Crie e proteja o certificado (está auto-assinado, mas nada impede de usar o Let's Encrypt):
+
+```
+sudo openssl req $@ -new -x509 -days 730 -nodes -out /etc/nginx/cert.pem -keyout /etc/nginx/cert.key
+sudo chmod 600 /etc/nginx/cert.pem
+sudo chmod 600 /etc/nginx/cert.key
+```
