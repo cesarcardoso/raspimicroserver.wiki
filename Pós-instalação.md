@@ -6,3 +6,4 @@ Abra no seu navegador https://raspberrypi.local (ou o nome que você escolher) e
 
 Instale os apps que você irá precisar, crie uma conta de usuário em separado para uso no dia-a-dia. Deslogue da sua conta de administrador e se logue com sua conta de usuário. Comece a usar sua instância Nextcloud portátil.
 
+_*Siga para [Utilização](https://github.com/cesarcardoso/raspimicroserver/wiki/Utiliza%C3%A7%C3%A3o)*_
