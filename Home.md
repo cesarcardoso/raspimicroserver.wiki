@@ -2,10 +2,4 @@
 
 Esta wiki documenta toda a parte técnica do projeto. A motivação e os resultados estão aqui.
 
-### Partes do projeto (links no menu à direita)
-
-* Antes de instalar
-* Configuração inicial
-* Instalação do Nextcloud
-* Pós-Instalação
-* Utilização
+As páginas de cada parte do projeto estão no link à direita. [Comece aqui](https://github.com/cesarcardoso/raspimicroserver/wiki/Antes-de-instalar) e siga rigorosamente a ordem.
