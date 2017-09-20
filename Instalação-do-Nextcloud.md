@@ -140,3 +140,5 @@ sudo mv nextcloud/ /var/www/
 sudo chown -R www-data:www-data /var/www
 rm -rf nextcloud nextcloud-12.0.3.tar.bz2
 ```
+
+_*Siga para [Pós-Instalação](https://github.com/cesarcardoso/raspimicroserver/wiki/P%C3%B3s-instala%C3%A7%C3%A3o)*_
