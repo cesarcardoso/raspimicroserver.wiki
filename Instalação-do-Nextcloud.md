@@ -126,4 +126,17 @@ Edite `/etc/php/7.0/fpm/pool.d/www.conf` e mude a linha iniciada por `listen=` p
 
 Não é estritamente necessário no nosso caso, mas caso seja edite o arquivo `/etc/dphys-swapfile` e altere a linha `CONF_SWAPSIZE=100` para `CONF_SWAPSIZE=512`.
 
-Reinicie o Raspi.
+Reinicie o Raspi. Espere o computador estar acessível e volte a acessar via SSH.
+
+## A instalação em si
+
+A versão mais atual do Nextcloud, quando este wiki foi publicado, era a 12.0.3. *Sempre verifique [no site do Nextcloud](https://nextcloud.com/install/#instructions-server) qual a versão estável mais recente!*
+
+```
+sudo mkdir -p /var/www/nextcloud
+sudo wget https://download.nextcloud.com/server/releases/nextcloud-12.0.3.tar.bz2
+sudo tar xvf nextcloud-12.0.3.tar.bz2
+sudo mv nextcloud/ /var/www/
+sudo chown -R www-data:www-data /var/www
+rm -rf nextcloud nextcloud-12.0.3.tar.bz2
+```
