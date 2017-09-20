@@ -37,3 +37,5 @@ sudo apt-get update && sudo apt-get upgrade
 ```
 
 Reinicie o Raspi.
+
+_*Siga para a [Instalação do Nextcloud](https://github.com/cesarcardoso/raspimicroserver/wiki/Instala%C3%A7%C3%A3o-do-Nextcloud)*_
