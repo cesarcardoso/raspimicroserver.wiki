@@ -1,5 +1,7 @@
 # Configuração inicial
 
+_*Esta página tem como base este gist de Andrew Mulholland: https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a*_
+
 ## Sistema operacional
 
 Baixe o Raspbian (aconselho o Stretch Lite, que é menor) [na Raspberry Pi Foundation](https://www.raspberrypi.org/downloads/raspbian/); siga as [instruções de instalação](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) (em inglês) para passar a imagem para o microSD.
